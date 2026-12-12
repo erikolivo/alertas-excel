@@ -2,5 +2,6 @@
   "fecha": "2026-12-11",
   "resumen": true,
   "destacados": true,
-  "cierre": true
+  "cierre": true,
+  "reporte": true
 }
