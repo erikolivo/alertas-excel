@@ -1,7 +1,4 @@
 {
-  "fecha": "2027-01-01",
-  "cierre": true,
-  "reporte": true,
-  "resumen": true,
-  "destacados": true
+  "fecha": "2027-01-02",
+  "cierre": true
 }
